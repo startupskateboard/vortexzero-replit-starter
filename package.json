@@ -1,0 +1,7 @@
+{
+  "name": "vortexzero-replit-saas-starter",
+  "version": "1.0.0",
+  "description": "Free MIT SaaS Boilerplate for Replit & Replit Agent pre-wired with Vortex Zero MCP",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}

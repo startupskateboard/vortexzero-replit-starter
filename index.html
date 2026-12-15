@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acme SaaS — Free Replit Agent SaaS Boilerplate</title>
+  <meta name="description" content="Pre-wired with 2 KB cookie-free analytics, 6 KB live support chat, CORS waitlist backend, pricing cards, and 4 KB bug reporting.">
+  <style>
+    :root { --bg:#0d0e12; --card:#151720; --fg:#f6f6f3; --muted:#9ca3af; --accent:#4e63ff; --border:#252836; --ok:#22c55e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+    .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+    header { padding:18px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+    .nav { display:flex; gap:16px; font-size:14px; align-items:center; }
+    a { color:#9aa7ff; text-decoration:none; }
+    .hero { padding:64px 0 36px; text-align:center; }
+    .pill { display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(78,99,255,.15); color:#9aa7ff; font-size:12px; font-weight:700; letter-spacing:.04em; }
+    h1 { font-size:clamp(2rem,5vw,3.3rem); line-height:1.08; letter-spacing:-.03em; margin:16px auto; max-width:760px; }
+    .sub { color:var(--muted); max-width:620px; margin:0 auto 28px; font-size:1.08rem; }
+    .form { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; max-width:480px; margin:0 auto; }
+    input { flex:1; min-width:220px; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--fg); font-size:15px; }
+    .btn { padding:12px 20px; border-radius:10px; border:0; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; font-size:15px; display:inline-block; text-align:center; }
+    .btn.sec { background:transparent; border:1px solid var(--border); color:var(--fg); }
+    .grid,.pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:32px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:8px; }
+    .card.hi { border-color:var(--accent); box-shadow:0 0 0 1px rgba(78,99,255,.35); }
+    .tag { font-size:11px; font-weight:700; letter-spacing:.06em; color:#9aa7ff; }
+    .price { font-size:2rem; font-weight:800; }
+    .price span { font-size:0.95rem; font-weight:500; color:var(--muted); }
+    .m { color:var(--muted); margin:0; font-size:0.92rem; }
+    .bar { background:rgba(34,197,94,.12); border-bottom:1px solid rgba(34,197,94,.25); padding:8px 16px; text-align:center; font-size:13px; color:#86efac; }
+    footer { margin-top:48px; padding:24px 0 40px; border-top:1px solid var(--border); color:var(--muted); font-size:14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+  </style>
+  <!-- Replace placeholder IDs via Vortex Zero MCP (https://vortexzero.com/mcp) or vortexzero.com -->
+  <script defer src="https://vortexzero.com/t.js" data-site="YOUR_SITE_ID"></script>
+  <script defer src="https://vortexzero.com/chat.js" data-box="YOUR_BOX_ID"></script>
+  <script defer src="https://vortexzero.com/bug.js" data-bug-box="YOUR_BUG_ID"></script>
+</head>
+<body>
+  <div class="bar">Live Template Preview · MIT License · <a href="https://vortexzero.com/templates" style="color:#fff;text-decoration:underline;">← Back to Vortex Zero Starter Boilerplates</a></div>
+  <div class="wrap">
+    <header>
+      <strong>Acme SaaS</strong>
+      <nav class="nav">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a class="btn" style="padding:8px 14px;font-size:13px;" href="#waitlist">Get Early Access →</a>
+      </nav>
+    </header>
+    <section class="hero" id="waitlist">
+      <span class="pill">REPLIT AGENT + VORTEX ZERO MCP</span>
+      <h1>Ship your Replit SaaS today — without $500/mo in SaaS bloat.</h1>
+      <p class="sub">Pre-wired with 2 KB cookie-free analytics, 6 KB live support chat, CORS waitlist backend, pricing cards, and 4 KB bug reporting.</p>
+      <form class="form" action="https://vortexzero.com/api/f/YOUR_FORM_ID" method="POST">
+        <input type="email" name="email" placeholder="founder@company.com" required>
+        <button class="btn" type="submit">Get Early Access →</button>
+      </form>
+    </section>
+    <section id="features" class="grid"><div class="card"><strong>2 KB Cookie-Free Analytics</strong><p class="m">Real-time visitors, Core Web Vitals, and AI crawler radar with zero cookie banners.</p></div><div class="card"><strong>6 KB Shadow DOM Live Chat</strong><p class="m">Instant visitor chat bubble forwarding straight to your Slack or Discord channel.</p></div><div class="card"><strong>4 KB Bug Reporter</strong><p class="m">Beta testers submit bugs with auto-captured console errors & failed fetches.</p></div></section>
+    <section id="pricing" class="pricing">
+      <div class="card"><span class="tag">STARTER</span><div class="price">$0</div><p class="m">Launch with free analytics, live chat, waitlist &amp; bug reporting.</p><a class="btn sec" href="#waitlist">Start Free</a></div>
+      <div class="card hi"><span class="tag">PRO · MOST POPULAR</span><div class="price">$29<span>/mo</span></div><p class="m">Custom domains, team seats, priority support &amp; API access.</p><a class="btn" href="#waitlist">Get Pro →</a></div>
+      <div class="card"><span class="tag">SCALE</span><div class="price">$99<span>/mo</span></div><p class="m">Dedicated SLA, SSO, audit logs &amp; custom onboarding.</p><a class="btn sec" href="#waitlist">Contact Sales</a></div>
+    </section>
+    <footer>
+      <span>© 2026 Acme SaaS</span>
+      <span>Built with <a href="https://vortexzero.com/for/replit">Vortex Zero for Replit</a></span>
+    </footer>
+  </div>
+</body>
+</html>
